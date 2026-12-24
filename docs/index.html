@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inbox Review Desk · Service agent</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:Inter,"Segoe UI",sans-serif;color:#17273b;background:#f4f6fa;line-height:1.5;--edge:#dbe2ea;--blue:#2850b5;--low:#52637a}
+body,h1,h2,h3,p{margin:0}
+header,section,nav,.tools,.row,.meta{display:flex;align-items:center;gap:12px}
+header{background:#12253c;padding:18px 5%;color:white;justify-content:space-between}
+header strong{display:flex;align-items:center;gap:12px;font-size:1.13rem}
+svg{width:30px;height:30px}
+a,button,input{font:inherit;font-size:.9rem}
+button,a{cursor:pointer;color:inherit}
+a{text-underline-offset:4px}
+main{max-width:1330px;margin:34px auto;padding:0 4%}
+section{justify-content:space-between;flex-wrap:wrap}
+h1{font-size:clamp(1.8rem,3vw,2.25rem);letter-spacing:-.04em}
+p,small{color:var(--low)}
+small,.meta{font-size:.88rem}
+.tools a{color:white;background:var(--blue);text-decoration:none;padding:10px 16px;border-radius:7px;font-weight:600}
+nav{gap:4px;margin:26px 0 16px;flex-wrap:wrap}
+button{background:white;border:1px solid var(--edge);border-radius:7px;padding:9px 13px;font-weight:600}
+button:hover{background:#eaf0ff}
+button[aria-pressed=true]{background:#192f4a;color:white;border-color:#192f4a}
+nav span{padding-left:6px;font-variant-numeric:tabular-nums}
+input{min-width:170px;margin-left:auto;padding:10px 12px;border:1px solid #becadd;border-radius:7px;color:inherit}
+.layout{display:grid;grid-template-columns:39% 61%;border-radius:13px;overflow:hidden;background:white;box-shadow:0 5px 19px #15325c08;border:1px solid var(--edge)}
+aside{border-right:1px solid var(--edge);height:655px;overflow-y:auto}
+aside button{width:100%;display:block;border:0;border-bottom:1px solid var(--edge);border-radius:0;text-align:left;padding:17px 21px}
+aside button[aria-current=true]{background:#eef3ff;box-shadow:inset 4px 0 var(--blue)}
+.row{justify-content:space-between;gap:6px}
+.row b{font-size:1rem}
+.meta{margin-top:8px;color:var(--low);font-weight:400;flex-wrap:wrap}
+.tag{font-size:.875rem;white-space:nowrap;border-radius:5px;padding:3px 9px;background:#eef1f6;color:#495c73;font-weight:600}
+.urgent{background:#ffebe9;color:#ad2e29}
+.DRAFT_FOR_APPROVAL{background:#ddf5ec;color:#066849}
+.NEEDS_HUMAN{background:#fff1d0;color:#87550b}
+article{padding:30px 35px;max-height:655px;overflow:auto}
+h2{font-size:1.65rem;letter-spacing:-.025em}
+h3{font-size:.89rem;margin-bottom:6px;color:#465b74}
+article p{color:#233952;line-height:1.65}
+.block{margin:22px 0}
+.note{background:#f2f6fb;border-radius:9px;padding:17px 20px}
+.reply{background:#eaf8f3}
+details{margin-top:24px;border-top:1px solid var(--edge);padding:15px 0}
+summary{cursor:pointer;font-weight:600}
+ol{border-left:2px solid #d6e1f0;margin:17px 6px;padding:0 0 0 19px}
+li{color:var(--low);font-size:.9rem;margin:13px 0}
+li::marker{color:var(--blue);content:'●   '}
+li b{display:block;color:#314b70}
+footer{margin-top:18px;color:var(--low);font-size:.9rem}
+@media(max-width:900px){input{margin-left:0}.layout{grid-template-columns:44% 56%}article{padding:20px}.row{flex-wrap:wrap}}
+@media(max-width:700px){.layout{display:block}aside{height:230px;border-right:0;border-bottom:2px solid var(--edge)}article{max-height:none}main{margin:20px auto}input{width:100%}nav{margin-top:18px}header{padding:15px 4%}header strong{font-size:1rem}button{padding:8px}}
+</style>
+</head>
+<body>
+<header><strong><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="#8ae2c3" stroke-width="2.3" stroke-linejoin="round"><path d="m3 18 5-12h16l5 12v8H3z"/><path d="M3 18h8l2 3h6l2-3h8M11 12h10"/></svg>Inbox Review Desk</strong><a href="https://github.com/Navneet1710/service-inbox-agent">View on GitHub</a></header>
+<main>
+<section><div><h1>Review queue</h1><p>Explore 24 synthetic emails processed by the Python agent. Urgent cases appear first.</p></div>
+<div class="tools"><a href="decisions.csv" download>Download CSV</a></div></section>
+<nav aria-label="Filters"><input type="search" placeholder="Search email or ticket" aria-label="Search email or ticket"></nav>
+<div class="layout"><aside aria-label="Message list"></aside><article aria-live="polite"></article></div>
+<footer>Read-only demo · Rules mode · 6 August 2030, India time · No email is sent.</footer>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
