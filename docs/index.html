@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Inbox Review Desk · Service agent</title>
 <style>
@@ -20,7 +22,21 @@ section{justify-content:space-between;flex-wrap:wrap}
 h1{font-size:clamp(1.8rem,3vw,2.25rem);letter-spacing:-.04em}
 p,small{color:var(--low)}
 small,.meta{font-size:.88rem}
-.tools a{color:white;background:var(--blue);text-decoration:none;padding:10px 16px;border-radius:7px;font-weight:600}
+.tools{flex-wrap:wrap}
+.tools a,.tools button{font-weight:600;text-underline-offset:3px}
+.tools a{color:var(--blue)}
+#upload{background:var(--blue);color:white;border-color:var(--blue);padding:10px 18px}
+#upload:hover{background:#18398e}
+[hidden]{display:none!important}
+.control{padding:18px 0 22px;border-bottom:1px solid var(--edge);margin-bottom:20px}
+.control small{display:block;margin-top:7px}
+#status{font-weight:600;color:#183c78}
+#status.error{color:#9a2626}
+.layout,.tools,.row,article,aside{overflow-wrap:anywhere;min-width:0}
+article p{white-space:pre-wrap}
+.loading{border:3px solid #cddbf4;border-top-color:var(--blue);width:18px;height:18px;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:9px;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion: reduce){.loading{animation:none}}
 nav{gap:4px;margin:26px 0 16px;flex-wrap:wrap}
 button{background:white;border:1px solid var(--edge);border-radius:7px;padding:9px 13px;font-weight:600}
 button:hover{background:#eaf0ff}
@@ -59,12 +75,30 @@ footer{margin-top:18px;color:var(--low);font-size:.9rem}
 <body>
 <header><strong><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="#8ae2c3" stroke-width="2.3" stroke-linejoin="round"><path d="m3 18 5-12h16l5 12v8H3z"/><path d="M3 18h8l2 3h6l2-3h8M11 12h10"/></svg>Inbox Review Desk</strong><a href="https://github.com/Navneet1710/service-inbox-agent">View on GitHub</a></header>
 <main>
-<section><div><h1>Review queue</h1><p>Explore 24 synthetic emails processed by the Python agent. Urgent cases appear first.</p></div>
-<div class="tools"><a href="decisions.csv" download>Download CSV</a></div></section>
+<section><div><h1>Review queue</h1><p>Run the Python agent on a support inbox and review each decision.</p></div>
+<div class="tools">
+<input id="file" type="file" accept=".json,application/json" hidden>
+<button id="upload">Upload JSON &amp; run</button>
+<button id="sample">Run sample</button>
+</div></section>
+<section class="control">
+<div><p>Files stay in this tab. No emails are sent.</p>
+<small>One JSON file with <code>inbox</code> and <code>open_tickets_export</code> · Up to 2 MiB and 500 emails</small></div>
+<div class="tools"><a href="sample.json" download="sample.json">Download example JSON</a></div>
+</section>
+<section>
+<div role="status"><span id="spin" class="loading"></span><span id="status">Starting Python…</span></div>
+<div id="reports" class="tools" hidden>
+<a id="csv" download="decisions.csv">Download CSV</a>
+<a id="md" download="review.md">Review Markdown</a>
+<button id="clear">Clear results</button>
+</div>
+</section>
+<div id="results" hidden>
 <nav aria-label="Filters"><input type="search" placeholder="Search email or ticket" aria-label="Search email or ticket"></nav>
 <div class="layout"><aside aria-label="Message list"></aside><article aria-live="polite"></article></div>
-<footer>Read-only demo · Rules mode · 6 August 2030, India time · No email is sent.</footer>
+</div>
+<footer>Python &amp; SQLite in your browser · Rules mode · Urgent reviews first · Groq is disabled</footer>
 </main>
-<script src="data.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body></html>

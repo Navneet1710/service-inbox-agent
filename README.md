@@ -2,7 +2,15 @@
 
 [Open the interactive review desk](https://navneet1710.github.io/service-inbox-agent/) · [Browse the code](https://github.com/Navneet1710/service-inbox-agent)
 
-The read-only demo shows a saved Python run on 24 synthetic emails. Search by ticket, filter by outcome or inspect the decision history. Run the CLI below to process a new export.
+The live demo runs the same Python agent on your JSON export. It starts by processing 24 synthetic emails. Choose **Upload JSON & run** to replace the sample, then inspect each decision and download the new CSV or Markdown report.
+
+## Run in the browser
+
+Use [the example JSON](https://navneet1710.github.io/service-inbox-agent/sample.json) as a template. Each email needs a unique string ID, subject, body and received timestamp. Include the ticket export in the same file. Timestamps must include a UTC offset. The browser accepts up to 2 MiB, 500 emails and 5,000 tickets.
+
+The page loads Python and SQLite from jsDelivr using [Pyodide](https://pyodide.org/en/stable/usage/webworker.html). A worker runs `run.process()` locally in rules mode. Uploaded data is passed as a string to the agent and never posted to a server, model or email service. Each run uses a fresh temporary database. Clear results to remove the displayed data and release the report links. Previously downloaded files remain on your device.
+
+The first load needs an internet connection. The CLI works offline. To preview the website locally, run `python -m http.server 8000 --bind 127.0.0.1 --directory docs` and visit http://127.0.0.1:8000/. If you edit the Python agent, copy `run.py`, `policy.py` and `model.py` into `docs/` before publishing. Tests check for drift and compare both reports byte for byte.
 
 A Python 3.11+ command-line program that drafts scheduled service updates for approval, flags exceptions for a person and files vendor or sales mail without replying. There is no send function. Only the optional Groq reviewer uses the network.
 
