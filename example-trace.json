@@ -1,0 +1,35 @@
+{
+  "source": "Simulated --llm run, mocked Groq responses. No network call.",
+  "message_id": "example",
+  "calls": [
+    {
+      "tool": "lookup_ticket",
+      "arguments": {
+        "ticket_id": "SR-50234"
+      },
+      "result": {
+        "ticket": "SR-50234",
+        "status": "scheduled",
+        "visit_date": "2031-03-04",
+        "slot": "11:00-14:00"
+      }
+    },
+    {
+      "tool": "get_case_history",
+      "arguments": {
+        "case_id": "SR-50234"
+      },
+      "result": []
+    },
+    {
+      "tool": "submit_decision",
+      "arguments": {
+        "route": "DRAFT_FOR_APPROVAL",
+        "category": "status",
+        "priority": "normal",
+        "reason": "[omitted]"
+      }
+    }
+  ],
+  "final_route": "DRAFT_FOR_APPROVAL"
+}

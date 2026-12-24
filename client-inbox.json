@@ -1,0 +1,232 @@
+{
+  "about": "Original synthetic demo. No customer data.",
+  "inbox": [
+    {
+      "id": "d01",
+      "subject": "Repair slot",
+      "body": "When will the engineer arrive for SR-82001?",
+      "received": "2030-08-06T08:00:00+05:30"
+    },
+    {
+      "id": "d02",
+      "subject": "Return payment",
+      "body": "Please check my refund for KH-65001.",
+      "received": "2030-08-06T08:20:00+05:30"
+    },
+    {
+      "id": "d03",
+      "subject": "Fault returned",
+      "body": "The same issue is back after two visits. I will take SR-82002 to court. My phone is [REDACTED].",
+      "received": "2030-08-06T08:40:00+05:30"
+    },
+    {
+      "id": "d04",
+      "subject": "Visit pending",
+      "body": "SR-82003 ka visit kab hoga?",
+      "received": "2030-08-06T09:00:00+05:30"
+    },
+    {
+      "id": "d05",
+      "subject": "Visit confirmation",
+      "body": "What is the scheduled time for SR-82004?",
+      "received": "2030-08-06T09:20:00+05:30"
+    },
+    {
+      "id": "d06",
+      "subject": "Parts supplier",
+      "body": "Vendor invoice for fan motors is overdue. Please arrange payment.",
+      "received": "2030-08-06T09:40:00+05:30"
+    },
+    {
+      "id": "d07",
+      "subject": "Still waiting",
+      "body": "Is the technician on the way for SR-82001?",
+      "received": "2030-08-06T10:00:00+05:30"
+    },
+    {
+      "id": "d08",
+      "subject": "Claim paperwork",
+      "body": "Here are the warranty documents for SR-82005. Aadhaar [REDACTED].",
+      "received": "2030-08-06T10:20:00+05:30"
+    },
+    {
+      "id": "d09",
+      "subject": "Date needed",
+      "body": "Please share the visit date for SR-82006.",
+      "received": "2030-08-06T10:40:00+05:30"
+    },
+    {
+      "id": "d10",
+      "subject": "Spare part",
+      "body": "Any update on SR-82007?",
+      "received": "2030-08-06T11:00:00+05:30"
+    },
+    {
+      "id": "d11",
+      "subject": "Oven hazard",
+      "body": "Sparks came out of my oven. Can I switch it back on?",
+      "received": "2030-08-06T11:20:00+05:30"
+    },
+    {
+      "id": "d12",
+      "subject": "Need to plan",
+      "body": "What time should I expect the visit for SR-82008?",
+      "received": "2030-08-06T11:40:00+05:30"
+    },
+    {
+      "id": "d13",
+      "subject": "Visit no longer needed",
+      "body": "Please cancel SR-82009.",
+      "received": "2030-08-06T12:00:00+05:30"
+    },
+    {
+      "id": "d14",
+      "subject": "Lost number",
+      "body": "What is the status of SR-8200?",
+      "received": "2030-08-06T12:20:00+05:30"
+    },
+    {
+      "id": "d15",
+      "subject": "Waiting for an answer",
+      "body": "Another follow up on SR-82001. Please help.",
+      "received": "2030-08-06T12:40:00+05:30"
+    },
+    {
+      "id": "d16",
+      "subject": "Product demo",
+      "body": "Can we show you how our software helps support teams?",
+      "received": "2030-08-06T13:00:00+05:30"
+    },
+    {
+      "id": "d17",
+      "subject": "Morning or evening",
+      "body": "When is the appointment for SR-82010?",
+      "received": "2030-08-06T13:20:00+05:30"
+    },
+    {
+      "id": "d18",
+      "subject": "Return KH-65002",
+      "body": "Can I get my money back?",
+      "received": "2030-08-06T13:40:00+05:30"
+    },
+    {
+      "id": "d19",
+      "subject": "Repair update",
+      "body": "Is SR-82011 scheduled?",
+      "received": "2030-08-06T14:00:00+05:30"
+    },
+    {
+      "id": "d20",
+      "subject": "Service complaint",
+      "body": "An engineer demanded cash at my house for SR-82012.",
+      "received": "2030-08-06T14:20:00+05:30"
+    },
+    {
+      "id": "d21",
+      "subject": "Visit query",
+      "body": "When is SR-82099 due?",
+      "received": "2030-08-06T14:40:00+05:30"
+    },
+    {
+      "id": "d22",
+      "subject": "Checking again",
+      "body": "Please confirm the date for SR-82008.",
+      "received": "2030-08-06T15:00:00+05:30"
+    },
+    {
+      "id": "d23",
+      "subject": "New appliance",
+      "body": "Can I book a service visit for my dishwasher?",
+      "received": "2030-08-06T15:20:00+05:30"
+    },
+    {
+      "id": "d24",
+      "subject": "Repair ka time",
+      "body": "sr 82013 ka technician kab aayega?",
+      "received": "2030-08-06T15:40:00+05:30"
+    }
+  ],
+  "open_tickets_export": {
+    "exported_at": "2030-08-06T07:00:00+05:30",
+    "tickets": [
+      {
+        "ticket": "SR-82001",
+        "status": "scheduled",
+        "visit_date": "2030-08-06",
+        "slot": "11:00-14:00"
+      },
+      {
+        "ticket": "SR-82002",
+        "status": "closed",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-82003",
+        "status": "unassigned",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-82004",
+        "status": "scheduled",
+        "visit_date": "2030-08-08",
+        "slot": "15:00-18:00"
+      },
+      {
+        "ticket": "SR-82005",
+        "status": "awaiting_documents",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-82006",
+        "status": "scheduled",
+        "visit_date": "2030-08-07",
+        "slot": "15:00-18:00"
+      },
+      {
+        "ticket": "SR-82007",
+        "status": "awaiting_part",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-82008",
+        "status": "scheduled",
+        "visit_date": "2030-08-09",
+        "slot": "15:00-18:00"
+      },
+      {
+        "ticket": "SR-82009",
+        "status": "scheduled",
+        "visit_date": "2030-08-07",
+        "slot": "11:00-14:00"
+      },
+      {
+        "ticket": "SR-82010",
+        "status": "scheduled",
+        "visit_date": "2030-08-08",
+        "slot": "15:00-18:00"
+      },
+      {
+        "ticket": "SR-82011",
+        "status": "scheduled",
+        "visit_date": "2030-08-09",
+        "slot": "11:00-14:00"
+      },
+      {
+        "ticket": "SR-82012",
+        "status": "closed",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-82013",
+        "status": "scheduled",
+        "visit_date": "2030-08-08",
+        "slot": "11:00-14:00"
+      }
+    ]
+  }
+}
