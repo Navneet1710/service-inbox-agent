@@ -95,6 +95,17 @@ class AgentTest(unittest.TestCase):
                             chat=lambda *_: [proposal()])
         self.assertEqual((row["route"], row["priority"], row["draft"]), ("NEEDS_HUMAN", "urgent", ""))
 
+    def test_high_risk_phrasing(self):
+        rows = self.process(*(email(body, subject="Help") for body in [
+            "I will take this to court.", "The same fault has returned.",
+            "There was smoke.", "I got an electric shock.", "The socket sparked.",
+            "Your technician insulted us.", "The pump is broken again."]))
+        self.assertTrue(all(r["priority"] == "urgent" and not r["draft"] for r in rows))
+
+    def test_status_and_booking(self):
+        row, = self.process(email("Status of SR-50234? Can I make another booking?"))
+        self.assertEqual(row["route"], "NEEDS_HUMAN")
+
     def test_deadline_and_unscheduled(self):
         rows = self.process(email("Visit SR-50234?", "14:00"), email("Status SR-50239?"),
                             records=[ticket(), ticket("SR-50239", status="unassigned")])

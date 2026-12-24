@@ -1,7 +1,7 @@
 id,received,case_id,route,priority,category,reason,draft
 d01,2030-08-06T08:00:00+05:30,SR-82001,SUPERSEDED,normal,status,Replaced by d07. Earlier draft retained in history.,
 d02,2030-08-06T08:20:00+05:30,KH-65001,NEEDS_HUMAN,normal,refund,Refund request requires review.,
-d03,2030-08-06T08:40:00+05:30,SR-82002,NEEDS_HUMAN,urgent,repeat_fault,Recurring fault or unsuccessful repair.,
+d03,2030-08-06T08:40:00+05:30,SR-82002,NEEDS_HUMAN,urgent,legal,Legal or consumer complaint threat. Recurring fault or unsuccessful repair.,
 d04,2030-08-06T09:00:00+05:30,SR-82003,NEEDS_HUMAN,normal,status,Record is unassigned. No confirmed schedule.,
 d05,2030-08-06T09:20:00+05:30,SR-82004,DRAFT_FOR_APPROVAL,normal,status,Exact scheduled ticket. Window still open at receipt.,"Hello! According to the export taken at 2030-08-06T07:00+05:30, your service visit for SR-82004 is scheduled for 2030-08-08, 15:00-18:00."
 d06,2030-08-06T09:40:00+05:30,,NO_REPLY,normal,accounts_payable,Vendor invoice for Accounts Payable.,

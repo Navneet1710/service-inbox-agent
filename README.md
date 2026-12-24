@@ -1,5 +1,9 @@
 # Service inbox agent
 
+[Open the interactive review desk](https://navneet1710.github.io/service-inbox-agent/) · [Browse the code](https://github.com/Navneet1710/service-inbox-agent)
+
+The read-only demo shows a saved Python run on 24 synthetic emails. Search by ticket, filter by outcome or inspect the decision history. Run the CLI below to process a new export.
+
 A Python 3.11+ command-line program that drafts scheduled service updates for approval, flags exceptions for a person and files vendor or sales mail without replying. There is no send function. Only the optional Groq reviewer uses the network.
 
 ## Run
